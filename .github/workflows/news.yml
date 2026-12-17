@@ -27,7 +27,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: 저장소 가져오기
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
 
       - name: 봉화 뉴스 수집 (언론사 공식 RSS + 열쇠가 있으면 네이버 검색)
         # NAVER_* Secrets 가 없어도 RSS 만으로 정상 동작한다.
